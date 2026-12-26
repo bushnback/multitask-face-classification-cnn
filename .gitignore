@@ -1,0 +1,24 @@
+# Datasets and photos: keep the folders, README notes and scripts, never the photos
+/1_input_images/**
+!/1_input_images/**/
+!/1_input_images/**/README.md
+!/1_input_images/**/*.py
+/2_train_val_split/**
+!/2_train_val_split/README.md
+/4_output_images/**
+!/4_output_images/README.md
+
+# Photos anywhere else
+*.jpg
+*.jpeg
+*.png
+
+# Trained networks: publish only the final one and its training history
+/3_trained_models/**
+!/3_trained_models/**/
+!/3_trained_models/README.md
+!/3_trained_models/attractiveness_b0_final.pth
+!/3_trained_models/training_history/facial_classifier_efficientnet_b0_20250325_234208/*
+
+# Python
+__pycache__/
