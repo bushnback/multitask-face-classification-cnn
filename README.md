@@ -1,4 +1,4 @@
-# Prediction of Attractiveness
+# Prediction of Attractiveness using EfficientNet CNN
 
 Can a neural network learn to classify a photo of a face as attractive or not attractive, and does that still work on photos from a completely different dataset?
 
