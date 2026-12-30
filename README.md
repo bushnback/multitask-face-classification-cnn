@@ -2,7 +2,7 @@
 
 Can a neural network learn to classify a photo of a face as attractive or not attractive, and does that still work on photos from a completely different dataset?
 
-This course project fine-tunes a multi-task convolutional neural network to predict gender and attractiveness. It uses EfficientNet, pretrained on ImageNet, and the labelled SCUT-FBP5500 dataset. The trained network then sorts photos from CelebA, a dataset it has never seen. It was very accurate at classifying gender but struggled more with attractiveness.
+This course project fine-tunes a multi-task convolutional neural network to predict gender and attractiveness. It uses EfficientNet, pretrained on ImageNet, and the labelled [SCUT-FBP5500](https://github.com/HCIILAB/SCUT-FBP5500-Database-Release) dataset. The trained network then sorts photos from CelebA, a dataset it has never seen. It was very accurate at classifying gender but struggled more with attractiveness.
 
 ## Getting started
 
@@ -25,6 +25,8 @@ Download [CelebA](https://mmlab.ie.cuhk.edu.hk/projects/CelebA.html) ("Align&Cro
 ```
 
 Subfolders are fine, and file names must stay as they are. You can use only some of the photos for a quicker run.
+
+The photos are also on [Kaggle](https://www.kaggle.com/datasets/jessicali9530/celeba-dataset), but the labels there are a `.csv` file, which the scripts do not read. For the comparison with CelebA's own labels, get `list_attr_celeba.txt` from the official page.
 
 ### 3. Run it
 
